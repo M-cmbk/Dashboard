@@ -1,0 +1,78 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user img {
+  border-radius: 50%;
+}
+
+/* levels */
+.Gold {
+  color: orange;
+}
+.Silver {
+  color: gray;
+}
+
+/* stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.box {
+  background: #f8f8ff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* bottom */
+.bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.chart {
+  background: #f8f8ff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.fake-chart {
+  height: 150px;
+  background: linear-gradient(to right, #6a5acd, #ff7eb3);
+  border-radius: 10px;
+}
+
+.target {
+  background: linear-gradient(135deg, #6a5acd, #9f7aea);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}

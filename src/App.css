@@ -1,0 +1,63 @@
+.app {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background: #5041BC;
+  border-radius: 25px 0px 0px 25px;
+  box-sizing: border-box;
+}
+
+/* LINK */
+.sidebar a {
+  text-decoration: none;
+  color: black;
+}
+
+/* ACTIVE */
+.sidebar a.active {
+  background: #ddd;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* RIGHT SIDE */
+.main {
+  flex: 1;
+  padding: 20px;
+  background: #FFFFFF;
+
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 25px 0px 0px 25px;
+}
+
+/* RIGHT HEADER */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* CONTENT */
+.content {
+  margin-top: 20px;
+}
+.right input{
+  border-color: 5041BC;
+  border-radius: 10px;
+  
+}
